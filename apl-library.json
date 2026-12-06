@@ -1,0 +1,20 @@
+{
+  "name": "clean_fid",
+  "package": "clean-fid",
+  "version": "1.0.0",
+  "title": "مكتبة clean_fid — مكتبة cleanfid للغة APL للغة APL",
+  "description": "مكتبة cleanfid للغة APL. كلمات عربية للغة APL تلف حزمة cleanfid.",
+  "entry": "clean_fid_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clean-fid"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clean_fid"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clean_fid"
+}
